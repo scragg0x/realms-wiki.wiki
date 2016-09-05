@@ -1,1 +1,2 @@
-Welcome to the realms-wiki wiki!
+Welcome to the realms-wiki wiki! random thing
+
